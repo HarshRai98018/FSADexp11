@@ -1,0 +1,8 @@
+com\klu\newsportal\controller\PortalUserController.class
+com\klu\newsportal\config\DataLoader.class
+com\klu\newsportal\NewsPortalFetchBackendApplication.class
+com\klu\newsportal\controller\ArticleController.class
+com\klu\newsportal\repository\PortalUserRepository.class
+com\klu\newsportal\repository\ArticleRepository.class
+com\klu\newsportal\entity\Article.class
+com\klu\newsportal\entity\PortalUser.class
